@@ -4,7 +4,7 @@
   type: conference 
   title: "Beyond Compliance: Norm Internalisation in Multi-Agent Systems"
   authors: Yining Yuan, Weiru Liu, and Nirav Ajmeri
-  venue: Proceedings of the 40th Annual AAAI Conference on Artificial Intelligence (AAAI)
+  venue: Proceedings of the 41st Annual AAAI Conference on Artificial Intelligence (AAAI)
   location: Montreal 
   month: May
   pages: 1--9
@@ -31,7 +31,7 @@
   venue: Proceedings of the International Workshop on Coordination, Organizations, Institutions, Norms and Ethics for Governance of Multi-Agent Systems (COINE)
   location: Paphos
   month: May
-  pages: 1--2791
+  pages: 1--35
   x_doi: 10.5555/3709347.3744013
   code: W22
   link: COINE26-TIE.pdf
