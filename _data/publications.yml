@@ -2,11 +2,23 @@
 
 - year: 2027       
   type: conference 
+  title: "Moderate Selectivity is a Good Thing"
+  authors: Amanul Haque, Fardin Saad, Nirav Ajmeri, and Munindar P. Singh
+  venue: Proceedings of the 21st International AAAI Conference on Web and Social Media (ICWSM)
+  location: Edinburgh 
+  month: May
+  pages: 1--12
+  xdoi: 10.1007/978-3-032-39395-1_18
+  code: C29
+  xlink: ICWSM27-Selectivity.pdf
+
+- year: 2027       
+  type: conference 
   title: "Beyond Compliance: Norm Internalisation in Multi-Agent Systems"
   authors: Yining Yuan, Weiru Liu, and Nirav Ajmeri
   venue: Proceedings of the 41st Annual AAAI Conference on Artificial Intelligence (AAAI)
   location: Montreal 
-  month: May
+  month: Feb
   pages: 1--9
   xdoi: 10.1007/978-3-032-39395-1_18
   code: C28
